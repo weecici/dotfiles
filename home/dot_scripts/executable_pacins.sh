@@ -56,31 +56,24 @@ pkgs=(
   "tmux-plugin-manager"
   "zoxide"
   "eza"
-  "zip"
-  "unzip"
+  "7zip"
   "file-roller"
   "kanata-bin"
   "lazygit"
   "github-cli"
-  "act" # run github actions locally
   "yazi"
-  "python-nvidia-ml-py" # for undervolting nvidia gpu
   "cliphist"            # clipboard + history
-  "sway-audio-idle-inhibit-git"
   "wayvnc"
   "wf-recorder"
   "just" # justfile (like makefile)
   "cava" # for music visualization in terminal
   "btop" # system monitor in terminal
   "tlp-pd" # Power management for laptops
-  "tlpui"
   "zellij"
   "etcher-bin" # flash os images to usb
   "himalaya" # cli mail
   "wlsunset"
-  "swayidle"
   "grimblast" # screenshot tool
-  "drawy" # whiteboard tool
 
   # network tools
   "nmap"
@@ -98,8 +91,7 @@ pkgs=(
   "obsidian" # note-taking
 
   # file manager plugins
-  "tumbler" # make thunar show thumbnails
-  "gvfs"    # trash can
+  "gvfs"  # trash can
   "archlinux-xdg-menu" # fix dolphin not remember default apps, set XDG_MENU_PREFIX=arch-kbuildsycoca6
 
   # input method
@@ -109,21 +101,9 @@ pkgs=(
   "fcitx5-unikey"
   "fcitx5-configtool"
 
-  # hyprwm
-  "hypridle"
-  "hyprsunset"
-  "hyprlock"
-
-  # DankMaterialShell
-  "dms-shell"
-  "dms-shell-hyprland"
-  "dms-shell-niri"
+  # dank material shell
+  "dux-shell"
   "matugen-bin"
-
-  # waydroid
-  "waydroid"
-  "waydroid-image"
-  "waydroid-helper"
 
   # niri
   "niri"
